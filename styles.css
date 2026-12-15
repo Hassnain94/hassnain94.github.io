@@ -114,4 +114,26 @@
   .case-feature, .ai-grid { grid-template-columns: minmax(0, 1fr); }
   .learning-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .workflow-gallery { grid-template-columns: minmax(0, 1fr); }
+
+  .contact-art {
+    width: 144px;
+    height: 144px;
+    margin: 48px auto 0;
+  }
+
+  .contact-art > span {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    font-size: 64px;
+    line-height: 1;
+  }
+
+  .contact-circle { inset: 12px; width: auto; height: auto; }
+  .contact-circle.circle-b { inset: 0; }
+
+  .footer-inner { grid-template-columns: minmax(0, 1fr); }
+  .site-footer p, .site-footer small { grid-column: 1; text-align: left; }
+  .site-footer .footer-inner > div { flex-wrap: wrap; gap: 16px 22px; }
 }
