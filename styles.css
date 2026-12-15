@@ -16,6 +16,20 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit-two{animation:none}.button{transition:none}}
 .contact-section .button-dark{max-width:100%;gap:18px;overflow-wrap:anywhere;text-align:left}
 
+.brand-portrait {
+  display: block;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border: 1px solid #7c9862;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 760px) {
+  .brand-portrait { width: 46px; height: 46px; }
+}
+
 .case-feature {
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   align-items: center;
